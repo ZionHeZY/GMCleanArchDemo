@@ -1,15 +1,15 @@
 package com.hezy.gm.core.di
 
-import com.hezy.gm.data.local.InMemoryPlayerDataSource
-import com.hezy.gm.data.local.InMemoryQuestDataSource
-import com.hezy.gm.data.local.InMemorySessionDataSource
-import com.hezy.gm.data.remote.DiceRandomSource
+import com.hezy.gm.data.local.InMemoryProfileDataSource
+import com.hezy.gm.data.local.InMemoryTaskDataSource
+import com.hezy.gm.data.local.InMemoryRecordDataSource
+import com.hezy.gm.data.remote.MetricRandomSource
 import com.hezy.gm.data.remote.PostRemoteDataSource
-import com.hezy.gm.domain.impl.DiceGatewayImpl
-import com.hezy.gm.domain.impl.PlayerGatewayImpl
+import com.hezy.gm.domain.impl.MetricGatewayImpl
+import com.hezy.gm.domain.impl.ProfileGatewayImpl
 import com.hezy.gm.domain.impl.PostGatewayImpl
-import com.hezy.gm.domain.impl.QuestGatewayImpl
-import com.hezy.gm.domain.impl.SessionGatewayImpl
+import com.hezy.gm.domain.impl.TaskGatewayImpl
+import com.hezy.gm.domain.impl.RecordGatewayImpl
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn
@@ -22,27 +22,27 @@ object GatewayModule {
 
     @Provides
     @Singleton
-    fun providePlayerGateway(
-        dataSource: InMemoryPlayerDataSource
-    ) = PlayerGatewayImpl(dataSource)
+    fun provideProfileGateway(
+        dataSource: InMemoryProfileDataSource
+    ) = ProfileGatewayImpl(dataSource)
 
     @Provides
     @Singleton
-    fun provideQuestGateway(
-        dataSource: InMemoryQuestDataSource
-    ) = QuestGatewayImpl(dataSource)
+    fun provideTaskGateway(
+        dataSource: InMemoryTaskDataSource
+    ) = TaskGatewayImpl(dataSource)
 
     @Provides
     @Singleton
-    fun provideDiceGateway(
-        diceRandomSource: DiceRandomSource
-    ) = DiceGatewayImpl(diceRandomSource)
+    fun provideMetricGateway(
+        diceRandomSource: MetricRandomSource
+    ) = MetricGatewayImpl(diceRandomSource)
 
     @Provides
     @Singleton
-    fun provideSessionGateway(
-        dataSource: InMemorySessionDataSource
-    ) = SessionGatewayImpl(dataSource)
+    fun provideRecordGateway(
+        dataSource: InMemoryRecordDataSource
+    ) = RecordGatewayImpl(dataSource)
 
     @Provides
     @Singleton

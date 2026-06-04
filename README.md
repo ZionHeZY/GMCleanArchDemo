@@ -1,6 +1,6 @@
-# GM Clean Architecture Demo
+# Clean Architecture Demo
 
-A Game Master management Android application demonstrating **Clean Architecture** with multi-module layering, inspired by [SeerPadRobot](https://github.com/ZionHeZY/Rob) and [BleMsg](https://github.com/ZionHeZY/BleMsg).
+An Android application demonstrating **Clean Architecture** with multi-module layering, inspired by [SeerPadRobot](https://github.com/ZionHeZY/Rob) and [BleMsg](https://github.com/ZionHeZY/BleMsg).
 
 ## Architecture Overview
 
@@ -37,9 +37,9 @@ model (Entities + Gateway Interfaces + UseCases)
 
 ### Compose Version
 - Home dashboard showing architecture layers
-- Player management (CRUD)
-- Quest management (CRUD + status tracking)
-- Dice roller (D4/D6/D8/D10/D12/D20/D100)
+- Profile management (CRUD)
+- Task management (CRUD + status tracking)
+- Metric generator (random value tools)
 
 ### XML Layout Version
 - Material3 designed list screen

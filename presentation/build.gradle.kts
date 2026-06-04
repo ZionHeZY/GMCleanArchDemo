@@ -7,15 +7,15 @@ plugins {
 }
 
 android {
-    namespace = project.property("gm.applicationId") as String
+    namespace = project.property("app.applicationId") as String
     compileSdk = 35
 
     defaultConfig {
-        applicationId = project.property("gm.applicationId") as String
+        applicationId = project.property("app.applicationId") as String
         minSdk = 24
         targetSdk = 35
-        versionCode = (project.property("gm.versionCode") as String).toInt()
-        versionName = project.property("gm.versionName") as String
+        versionCode = (project.property("app.versionCode") as String).toInt()
+        versionName = project.property("app.versionName") as String
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

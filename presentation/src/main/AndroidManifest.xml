@@ -4,16 +4,16 @@
     <uses-permission android:name="android.permission.INTERNET" />
 
     <application
-        android:name="com.hezy.gm.presentation.GMApplication"
+        android:name="com.hezy.gm.presentation.CleanArchApplication"
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
-        android:theme="@style/Theme.GMCleanArchDemo">
+        android:theme="@style/Theme.CleanArchDemo">
 
         <activity
             android:name="com.hezy.gm.presentation.MainActivity"
             android:exported="true"
-            android:theme="@style/Theme.GMCleanArchDemo">
+            android:theme="@style/Theme.CleanArchDemo">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
@@ -25,7 +25,7 @@
             android:exported="false"
             android:label="XML Layout Version"
             android:parentActivityName="com.hezy.gm.presentation.MainActivity"
-            android:theme="@style/Theme.GMCleanArchDemo" />
+            android:theme="@style/Theme.CleanArchDemo" />
 
     </application>
 </manifest>

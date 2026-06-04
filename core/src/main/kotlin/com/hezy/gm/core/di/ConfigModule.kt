@@ -1,7 +1,7 @@
 package com.hezy.gm.core.di
 
-import com.hezy.gm.core.config.GameConfigImpl
-import com.hezy.gm.model.config.GameConfig
+import com.hezy.gm.core.config.AppConfigImpl
+import com.hezy.gm.model.config.AppConfig
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn
@@ -14,5 +14,5 @@ object ConfigModule {
 
     @Provides
     @Singleton
-    fun provideGameConfig(): GameConfig = GameConfigImpl()
+    fun provideAppConfig(): AppConfig = AppConfigImpl()
 }
